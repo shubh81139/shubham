@@ -6,7 +6,7 @@
   <a href="https://github.com/shubh81139">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFD700&center=true&vCenter=true&width=700&lines=Aspiring+Applied+Scientist;ML+%7C+NLP+%7C+Deep+Learning;Building+Scalable+AI+Solutions+on+AWS;Physics-Informed+AI+Researcher;Innovating+at+the+Intersection+of+Science+and+Tech" alt="Typing SVG" />
   </a>
-</p>
+</p> 
 
 <h3 align="center">Applied Scientist | ML Researcher | Cloud Developer</h3>
 
