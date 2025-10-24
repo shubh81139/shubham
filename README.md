@@ -2,11 +2,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1931,100:FFD700&height=180&section=header&text=👋%20Hello,%20I'm%20Shubham%20Kumar!&fontSize=35&fontColor=FFD700&fontAlignY=35" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/shubh81139">
+<div align="center">
+
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFD700&center=true&vCenter=true&width=700&lines=Aspiring+Applied+Scientist;ML+%7C+NLP+%7C+Deep+Learning;Building+Scalable+AI+Solutions+on+AWS;Physics-Informed+AI+Researcher;Innovating+at+the+Intersection+of+Science+and+Tech" alt="Typing SVG" />
-  </a>
-</p> 
+
+</div> 
 
 <h3 align="center">Applied Scientist | ML Researcher | Cloud Developer</h3>
 
